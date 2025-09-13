@@ -1,5 +1,5 @@
 # API Conversor
-Este proyecto busca implementar API en Node con Express.js que permite realizar conversiones entre unidades, soporta conversiones como: grados celcius y farenheit y viceversa, asi como tambien de kilometros a millas y viceversa.
+Este proyecto busca implementar una API en Node con Express.js que permite realizar conversiones entre unidades, soporta conversiones como: grados celcius y farenheit y viceversa, asi como tambien de kilometros a millas y viceversa.
 
 # 1. Crear la carpeta del proyecto.
 Primero descargamos el archivo index.js, y lo guardamos en la carpeta de nuestra preferencia, si aún no tienes una carpeta, crea una nueva y coloca dentro el archivo.
